@@ -439,7 +439,7 @@ export const TOPICS: Topic[] = [
           'A pleasant forecast is not evidence that a cave is open or a route is safe. Conservation work, temporary closures and local warnings can override the general ASI listing, which gives sunrise-to-sunset visiting and a weekly Tuesday closure.'
         ],
         bullets: [
-          'Use the weather panel on the home page for a current regional model, not as an access or safety clearance.',
+          'The home page links to the official IMD regional forecast. Confirm access with ASI.',
           'Rely on the India Meteorological Department for official warnings.',
           'Confirm current path closures and entry rules with ASI on the day.',
           'Wear footwear with grip and allow extra time for slower movement.'
@@ -456,7 +456,7 @@ export const TOPICS: Topic[] = [
     faqs: [
       { q: 'Is Kailasa Temple open during the monsoon?', a: 'The ASI listing gives sunrise-to-sunset visiting with a weekly Tuesday closure, but temporary restrictions can apply. Confirm current status with ASI before travelling.' },
       { q: 'Are the stone surfaces slippery?', a: 'Wet excavated stone and steps can be slippery. This guide has not surveyed current conditions; use grippy footwear and follow on-site instructions.' },
-      { q: 'Where do I find official weather warnings?', a: 'Use the India Meteorological Department. The home-page weather panel is a regional model and is not an official warning or access clearance.' }
+      { q: 'Where do I find official weather warnings?', a: 'Use the India Meteorological Department. The home page links to the official IMD regional forecast. Confirm site access with ASI.' }
     ],
     related: ['best-time-to-visit', 'family-guide', 'accessibility', 'opening-hours', 'photography-guide']
   },
