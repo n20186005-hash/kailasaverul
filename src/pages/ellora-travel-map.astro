@@ -7,6 +7,7 @@ const title = 'Ellora Travel Map: 5 Routes Around Kailasa Temple';
 const description = 'Choose from five Ellora routes for caves, monsoon views, family stops, birdwatching and village temples. Plan transport and tickets before you go.';
 const canonical = new URL(mapPath, 'https://kailasaverul.com/').href;
 const mapImage = '/maps/ellora-five-routes.svg';
+const klookTransfer = 'https://affiliate.klook.com/redirect?aid=151324&aff_adid=1723773&k_site=https%3A%2F%2Fwww.klook.com%2Fen-IN%2Factivity%2F133056-a-day-among-the-gods-ajanta-and-ellora-caves-trip-from-aurangabad%2F';
 
 const faq = [
   {
@@ -138,6 +139,26 @@ const references = [
           <li><a href="/from-railway-station/">From the railway station / <span lang="mr">रेल्वे स्थानकातून</span></a> · <a href="https://enquiry.indianrail.gov.in/mntes/">Indian Railways NTES</a></li>
           <li><a href="/from-airport/">From the airport / <span lang="mr">विमानतळातून</span></a></li>
         </ul>
+        <section class="card transfer-option" aria-labelledby="transfer-title">
+          <h3 id="transfer-title">Optional paid transport to Ellora and Ajanta<span lang="mr">वेरूळ व अजिंठ्यासाठी ऐच्छिक सशुल्क वाहन</span></h3>
+          <p>For a same-day visit to both cave complexes, this roughly 10-hour private car package offers pickup and return at designated points in Chhatrapati Sambhajinagar (Aurangabad), with English-speaking staff. Allow about two hours at Ellora, including time for Kailasa Temple (Cave 16) if open, and two hours at Ajanta.</p>
+          <p lang="mr">दोन्ही लेणीसमूह एकाच दिवशी पाहायचे असल्यास, या सुमारे १० तासांच्या खासगी वाहनसेवेत छत्रपती संभाजीनगरमधील (औरंगाबाद) ठरावीक ठिकाणांहून ने-आण आणि इंग्रजी बोलणारे कर्मचारी आहेत. वेरूळसाठी साधारण दोन तास मिळतात. लेणे १६ खुले असेल तर त्यात कैलास मंदिर पाहता येते. अजिंठ्यासाठी साधारण दोन तास मिळतात.</p>
+          <p><strong>Guide, cave admission and meals are excluded.</strong> Check your pickup point and cancellation terms on Klook before paying. <a href={sources.asi}>Ellora closes on Tuesdays</a> and <a href="https://maharashtratourism.gov.in/cave/ajanta/">Ajanta closes on Mondays</a>. For more time at Ellora, take a state bus or local taxi and buy admission through ASI.</p>
+          <p lang="mr"><strong>मार्गदर्शक, लेण्यांची प्रवेश तिकिटे आणि जेवण यांचा यात समावेश नाही.</strong> पैसे भरण्यापूर्वी Klook वर वाहन कुठून घेणार आणि रद्द करण्याच्या अटी तपासा. <a href={sources.asi}>वेरूळ मंगळवारी बंद</a> असते आणि <a href="https://maharashtratourism.gov.in/cave/ajanta/">अजिंठा सोमवारी बंद</a> असते. वेरूळला अधिक वेळ द्यायचा असेल तर एसटी बस किंवा स्थानिक टॅक्सीने जा आणि ASI कडून प्रवेश तिकीट घ्या.</p>
+          <p class="small transfer-disclosure">We may earn a commission if you book through this Klook affiliate link.
+            <span lang="mr">या Klook संलग्न दुव्यावरून आरक्षण केल्यास आम्हाला कमिशन मिळू शकते.</span>
+          </p>
+          <a class="transfer-cta" href={klookTransfer} rel="sponsored">
+            <span>Check private car prices on Klook</span>
+            <span lang="mr">Klook वर खासगी वाहनाचे दर तपासा</span>
+          </a>
+          <p class="small">If you follow this link, Klook may receive the affiliate IDs in the link, your IP address, and browser and device information. Klook may use cookies to credit the referral. Bookings, payments and cancellations are handled on Klook’s website.</p>
+          <p class="small" lang="mr">हा दुवा उघडल्यास त्यातील संलग्न आयडी, तुमचा आयपी पत्ता तसेच ब्राउझर व उपकरणाची माहिती Klook कडे जाऊ शकते. आरक्षण कोणत्या दुव्यावरून आले हे ओळखण्यासाठी Klook कुकीज वापरू शकते. आरक्षण, पैसे भरणे आणि आरक्षण रद्द करणे Klook च्या संकेतस्थळावर होते.</p>
+          <p class="small">
+            <a href="https://www.klook.com/en-IN/policy/">Klook Privacy Policy <span lang="mr">/ गोपनीयता धोरण</span></a> ·
+            <a href="https://www.klook.com/en-IN/conditions/">Klook Terms of Use <span lang="mr">/ वापराच्या अटी</span></a>
+          </p>
+        </section>
         <p>Check your date on the official ASI ticket service. ASI lists Ellora as closed on Tuesdays. Allow extra time for festival and weekend queues at working shrines. In hot months start early. In monsoon conditions use the <a href="/monsoon-visit/">rainy-day guide</a> and shorten the cave circuit if surfaces are wet.</p>
         <p lang="mr">ASI च्या अधिकृत तिकीट सेवेत तारीख तपासा. ASI नुसार वेरूळ लेणी मंगळवारी बंद असतात. उत्सव व शनिवार-रविवारी देवस्थानांच्या रांगांसाठी अधिक वेळ धरा. उन्हाळ्यात लवकर निघा. पावसाळ्यात <a href="/monsoon-visit/" hreflang="en">पावसाळी भेटीचा इंग्रजी मार्गदर्शक</a> पाहा व वाट ओली असेल तर कमी लेणी निवडा.</p>
         <p><a class="btn" href={sources.tickets}>Check official ASI tickets <span lang="mr">/ अधिकृत तिकिटे तपासा</span></a></p>
@@ -216,6 +237,33 @@ const references = [
   .marker { font-size: .85em; color: var(--route-color); }
   .route-note { border-inline-start: 2px solid var(--route-color); padding-inline-start: .8rem; }
   #transport .btn { white-space: normal; max-width: 100%; }
+  .transfer-option { margin-block: 1.5rem; }
+  .transfer-option h3 span, .transfer-disclosure span { display: block; }
+  .transfer-cta {
+    display: inline-flex;
+    box-sizing: border-box;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-width: min(280px, 100%);
+    min-height: 64px;
+    max-width: 100%;
+    padding: .55rem .9rem;
+    border-radius: .7rem;
+    background: #f2cb80;
+    color: #171713;
+    font-size: 1.0625rem;
+    font-weight: 750;
+    line-height: 1.35;
+    text-align: center;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+  }
+  .transfer-cta:hover { background: #ffda94; }
+  .transfer-cta:focus-visible { outline: 3px solid #fdf4e0; outline-offset: 3px; }
   header .plain-link { text-align: end; }
-  @media (max-width: 48rem) { .map-layout { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 48rem) {
+    .map-layout { grid-template-columns: minmax(0, 1fr); }
+    .transfer-cta { width: 100%; }
+  }
 </style>
