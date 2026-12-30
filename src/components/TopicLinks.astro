@@ -1,5 +1,6 @@
 ---
 import { TOPIC_GROUPS, TOPIC_GROUP_ORDER, topicsByGroup, topicPath, TOPIC_COUNT } from '../data/topics';
+import { mapPath } from '../data/ellora-travel-map';
 ---
 <section class="section" id="guides"><div class="shell">
   <h2 lang="mr">विषयानुसार मार्गदर्शक <span lang="en">Explore Kailasa Temple and Ellora by topic</span></h2>
@@ -7,6 +8,7 @@ import { TOPIC_GROUPS, TOPIC_GROUP_ORDER, topicsByGroup, topicPath, TOPIC_COUNT 
   {TOPIC_GROUP_ORDER.map(group => <section class="topic-group" id={'guides-' + group} aria-labelledby={'guides-' + group + '-title'}>
     <h3 id={'guides-' + group + '-title'}>{TOPIC_GROUPS[group].label}</h3>
     <p class="small">{TOPIC_GROUPS[group].blurb}</p>
+    {group === 'routes' && <p><a href={mapPath}><span lang="mr">वेरूळ प्रवास नकाशा व पाच मार्ग</span> / Ellora travel map and five themed routes</a></p>}
     <div class="topic-grid">
       {topicsByGroup(group).map(t => <a class="card topic-card" lang="en" href={topicPath(t.slug)}><strong>{t.h1}</strong><span>{t.metaDescription}</span></a>)}
     </div>

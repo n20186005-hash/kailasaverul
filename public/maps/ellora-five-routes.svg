@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="684" viewBox="0 0 560 684" role="img" aria-labelledby="map-title map-desc">
+  <title id="map-title">Ellora and Chhatrapati Sambhajinagar travel map · वेरूळ व छत्रपती संभाजीनगर</title>
+  <desc id="map-desc">Five schematic routes. The Ellora cliff runs north to south. Khuldabad lies south of Ellora, and Chhatrapati Sambhajinagar lies to the southeast. Numbered stops match the route lists.</desc>
+  <defs>
+    <circle id="pin" r="19" fill="#1d1e1a" stroke="currentColor" stroke-width="2.5"/>
+  </defs>
+  <rect width="560" height="684" rx="24" fill="#23251e"/>
+  <g fill="none" stroke="#5a6047" stroke-width="1">
+    <rect x="20" y="52" width="520" height="285" rx="17"/>
+    <rect x="20" y="350" width="520" height="120" rx="17"/>
+    <rect x="20" y="483" width="520" height="181" rx="17"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#f0ead8" font-size="23" font-weight="650">
+    <text x="28" y="34">Ellora &amp; beyond · वेरूळ परिसर</text>
+    <text x="41" y="84" font-size="20">वेरूळ · Verul / Ellora</text>
+    <text x="41" y="381" font-size="20">खुलताबाद · Khuldabad</text>
+    <text x="41" y="513" font-size="19">छत्रपती संभाजीनगर · Chhatrapati Sambhajinagar</text>
+  </g>
+  <g stroke="#f0ead8" stroke-width="2" fill="none">
+    <path d="M512 109V83m-6 7 6-7 6 7"/>
+  </g>
+  <text x="506" y="77" font-family="system-ui, sans-serif" font-size="15" fill="#f0ead8">N</text>
+  <g fill="none" stroke="#464b38" stroke-width="8" stroke-linecap="round" opacity=".85">
+    <path d="M366 103q-25 36-5 65t-15 56q-32 34-36 89"/>
+    <path d="M380 114q-20 30-1 59t-19 56q-27 30-29 62"/>
+    <path d="M396 124q-18 28 1 49t-21 62q-22 26-24 38"/>
+  </g>
+  <path d="M395 160q-18 7-33 15t-22 4q-16-8-29 1" fill="none" stroke="#508595" stroke-width="4" stroke-linecap="round"/>
+  <path d="M403 582c-21-10-11-30 15-19 22-4 33 12 12 23-11 9-20 8-27-4Z" fill="#345e6b"/>
+  <path d="M320 537q23-23 47 0m-40 5q17-16 35 0" fill="none" stroke="#565e46" stroke-width="3"/>
+  <g fill="none" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="6 7">
+    <path stroke="#f2bb77" d="M267 296 276 246Q258 151 311 117"/>
+    <path stroke="#81d6ed" d="M302 274 330 218 350 164"/>
+    <path stroke="#cdb7fa" d="M214 436 158 419C105 373 106 287 130 208"/>
+    <path stroke="#a9d98f" d="M414 591 378 574 346 547"/>
+    <path stroke="#f7a7bf" d="M223 631 218 587 244 547"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-weight="750" font-size="16" text-anchor="middle" dominant-baseline="central">
+    <g color="#f2bb77" fill="currentColor">
+      <use href="#pin" x="267" y="296"/><text x="267" y="296">H1</text>
+      <use href="#pin" x="276" y="246"/><text x="276" y="246">H2</text>
+      <use href="#pin" x="311" y="117"/><text x="311" y="117">H3</text>
+    </g>
+    <g color="#a9d98f" fill="currentColor">
+      <use href="#pin" x="414" y="591"/><text x="414" y="591">N1</text>
+      <use href="#pin" x="378" y="574"/><text x="378" y="574">N2</text>
+      <use href="#pin" x="346" y="547"/><text x="346" y="547">N3</text>
+    </g>
+    <g color="#81d6ed" fill="currentColor">
+      <use href="#pin" x="302" y="274"/><text x="302" y="274">W1</text>
+      <use href="#pin" x="330" y="218"/><text x="330" y="218">W2</text>
+      <use href="#pin" x="350" y="164"/><text x="350" y="164">W3</text>
+    </g>
+    <g color="#f7a7bf" fill="currentColor">
+      <use href="#pin" x="223" y="631"/><text x="223" y="631">F1</text>
+      <use href="#pin" x="218" y="587"/><text x="218" y="587">F2</text>
+      <use href="#pin" x="244" y="547"/><text x="244" y="547">F3</text>
+    </g>
+    <g color="#cdb7fa" fill="currentColor">
+      <use href="#pin" x="214" y="436"/><text x="214" y="436">V1</text>
+      <use href="#pin" x="158" y="419"/><text x="158" y="419">V2</text>
+      <use href="#pin" x="130" y="208"/><text x="130" y="208">V3</text>
+    </g>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="17" fill="#e7dfc9">
+    <text x="382" y="152">Waterfall</text>
+    <text x="382" y="173" lang="mr">हंगामी धबधबा</text>
+    <text x="54" y="177">Grishneshwar</text>
+    <text x="54" y="199" lang="mr">घृष्णेश्वर</text>
+    <text x="150" y="246">Kailasa</text>
+    <text x="150" y="268" lang="mr">कैलास</text>
+    <text x="247" y="427">Bhadra Maruti</text>
+    <text x="247" y="448" lang="mr">भद्रा मारुती</text>
+    <text x="445" y="593">Salim Ali</text>
+    <text x="445" y="614" lang="mr">सलीम अली</text>
+    <text x="64" y="553">Bibi Ka Maqbara</text>
+    <text x="64" y="574" lang="mr">बीबी का मकबरा</text>
+  </g>
+</svg>

@@ -1,0 +1,221 @@
+---
+import '../styles/global.css';
+import { sources } from '../data/guide';
+import { bilingual, mapPath, routes } from '../data/ellora-travel-map';
+
+const title = 'Ellora Travel Map: 5 Routes Around Kailasa Temple';
+const description = 'Choose from five Ellora routes for caves, monsoon views, family stops, birdwatching and village temples. Plan transport and tickets before you go.';
+const canonical = new URL(mapPath, 'https://kailasaverul.com/').href;
+const mapImage = '/maps/ellora-five-routes.svg';
+
+const faq = [
+  {
+    q: bilingual('I have only two hours at Ellora. Which route should I choose?', 'वेरूळसाठी फक्त दोन तास आहेत. कोणता मार्ग निवडावा?'),
+    a: bilingual('Start at Kailasa, then choose either Vishvakarma to the south or Rameshvara to the north if time and access permit. Save the northern Jain group for a longer visit.', 'कैलासपासून सुरुवात करा. वेळ आणि प्रवेश असेल तर दक्षिणेकडील विश्वकर्मा किंवा उत्तरेकडील रामेश्वर यांपैकी एक निवडा. जैन लेणी पुढच्या मोठ्या भेटीसाठी ठेवा.')
+  },
+  {
+    q: bilingual('What can I do on a Tuesday?', 'मंगळवारी काय पाहता येईल?'),
+    a: bilingual('ASI lists Ellora Caves as closed on Tuesdays. Consider the city ecology or family route instead after checking each stop’s own opening days. Plan the cave routes for another day.', 'ASI नुसार वेरूळ लेणी मंगळवारी बंद असतात. प्रत्येक ठिकाणाचा खुला दिवस तपासून शहरातील निसर्ग किंवा कुटुंबाचा मार्ग निवडा. लेण्यांची फेरी दुसऱ्या दिवशी ठेवा.')
+  },
+  {
+    q: bilingual('Can I see the waterfall throughout the year?', 'धबधबा वर्षभर दिसतो का?'),
+    a: bilingual('The waterfall by Cave 29 depends on rain. In dry weather go for the basalt ravine and cave architecture. After heavy rain ask ASI whether the official approach is open.', 'लेणे २९ जवळचा धबधबा पावसावर अवलंबून आहे. कोरड्या दिवसांत बेसॉल्टची घळ व लेण्याचे स्थापत्य पाहा. जोरदार पावसानंतर अधिकृत वाट खुली आहे का ते ASI कडे विचारा.')
+  },
+  {
+    q: bilingual('Can I follow the routes without a private car?', 'स्वतःच्या गाडीशिवाय हे मार्ग करता येतील का?'),
+    a: bilingual('Yes. Take a state bus or taxi from Chhatrapati Sambhajinagar to Verul, then use the open paths at Ellora. For the city routes use auto-rickshaws between stops. A prearranged return ride is especially helpful if you want to stop in both Khuldabad and Verul.', 'हो. छत्रपती संभाजीनगरहून वेरूळला एसटी बस किंवा टॅक्सी घ्या. लेणी परिसरात खुल्या वाटांनी चाला. शहरातील थांब्यांदरम्यान रिक्षा घ्या. खुलताबाद व वेरूळ दोन्ही ठिकाणी जाणार असाल तर परतीचे वाहन आधी ठरवणे उपयोगी ठरते.')
+  }
+];
+
+const references = [
+  [sources.asi, 'Archaeological Survey of India · Ellora cliff, caves and admission'],
+  ['https://maharashtratourism.gov.in/cave/ellora/', 'Maharashtra Tourism · Ellora'],
+  ['https://chhatrapatisambhajinagar.maharashtra.gov.in/en/tourist-place/ellora-leni-and-ghrishneshwar-jyotirlinga-temple-verul/', 'District administration · Verul and transport'],
+  ['https://www.sahapedia.org/the-architecture-of-ellora-caves', 'Sahapedia · Cave 29 and the seasonal waterfall'],
+  ['https://www.incredibleindia.gov.in/en/maharashtra/chhatrapati-sambhaji-nagar/salim-ali-lake-and-bird-sanctuary', 'Incredible India · Salim Ali Lake and Himayat Bagh'],
+  ['https://www.incredibleindia.gov.in/en/maharashtra/chhatrapati-sambhaji-nagar/chhatrapati-sambhaji-nagar-caves', 'Incredible India · Aurangabad Caves'],
+  ['https://chhsambhajinagar.in/heritagedetailpages/sidd.php', 'City visitor information · Siddharth Garden'],
+  ['https://www.incredibleindia.gov.in/en/maharashtra/chhatrapati-sambhaji-nagar/panchakki', 'Incredible India · Panchakki'],
+  ['https://chhatrapatisambhajinagar.maharashtra.gov.in/en/tourist-place/bibi-ka-makbara/', 'District administration · Bibi Ka Maqbara'],
+  ['https://www.incredibleindia.gov.in/en/maharashtra/chhatrapati-sambhaji-nagar/bhadra-maruti', 'Incredible India · Bhadra Maruti'],
+  ['https://censusindia.gov.in/nada/index.php/catalog/778/download/2762_DH_2011_2719_PART_A_DCHB_AURANGABAD.pdf#page=96', 'District Census Handbook · Khuldabad']
+];
+---
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="google-adsense-account" content="ca-pub-9279583389810634" />
+  <template data-adsense-disabled><script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9279583389810634" crossorigin="anonymous"></script></template>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>{title}</title>
+  <meta name="description" content={description}/>
+  <meta name="robots" content="index,follow,max-image-preview:large"/>
+  <link rel="canonical" href={canonical}/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:title" content={title}/>
+  <meta property="og:description" content={description}/>
+  <meta property="og:url" content={canonical}/>
+  <meta property="og:locale" content="en_IN"/>
+  <meta property="og:locale:alternate" content="mr_IN"/>
+  <meta property="og:image" content="https://kailasaverul.com/images/kailasa-social.jpg"/>
+  <meta property="og:image:alt" content="Historical upper rock-cut façades of Kailasa Temple at Ellora, photographed by Ms Sarah Welch"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="theme-color" content="#171713"/>
+  <link rel="icon" href="/icons/favicon.svg"/>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <div class="shell header-shell">
+      <a href="/" class="brand"><img src="/icons/logo.svg" alt="Kailasa Verul independent guide — home" width="240" height="72"/></a>
+      <a class="plain-link" href="/#guides"><span lang="mr">सर्व मार्गदर्शक</span> / All guides</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="section hero">
+      <div class="shell">
+        <h1>Ellora Travel Map: Five Routes Around Kailasa Temple <span lang="mr">वेरूळ प्रवास नकाशा: कैलास मंदिर परिसरातील पाच मार्ग</span></h1>
+        <div class="intro prose">
+          <p class="lead">Choose a route before arranging transport. Spend a morning on Ellora’s carved cliffs or seasonal ravine, take the family to shorter stops in the city, watch for birds near Delhi Gate, or visit the working shrines between Khuldabad and Verul.</p>
+          <p class="lead" lang="mr">वाहन ठरवण्याआधी मार्ग निवडा. वेरूळची शिल्पांकित लेणी किंवा हंगामी धबधब्याची घळ सकाळी पाहा. कुटुंबासोबत शहरात छोट्या भेटी घ्या, दिल्ली दरवाजाजवळ पक्षी पाहा किंवा खुलताबाद ते वेरूळच्या देवस्थानांना भेट द्या.</p>
+        </div>
+        <div class="map-layout">
+          <figure class="photo-frame">
+            <div class="map-scroll" tabindex="0" role="region" aria-label="Route map · मार्गांचा नकाशा" aria-describedby="map-scroll-help">
+              <img src={mapImage} width="560" height="684" alt="Schematic map with 15 numbered stops. H and W follow Ellora’s cliff, V links Khuldabad and Verul, and N and F run through Chhatrapati Sambhajinagar."/>
+            </div>
+            <figcaption><span id="map-scroll-help">If the map is cropped, swipe sideways or focus the map and use the arrow keys.
+                <br/><span lang="mr">नकाशा पूर्ण दिसत नसेल तर बाजूला सरकवा किंवा नकाशा निवडून डावी व उजवी बाणकळ वापरा.</span>
+              </span>
+              <br/>The numbered stops match the routes below. Relative positions are approximate. Use local signs and directions for navigation.
+              <br/><span lang="mr">नकाशातील क्रमांक खालील मार्गांशी जुळतात. ठिकाणांची सापेक्ष मांडणी साधारण आहे. वाटेसाठी स्थानिक फलक व सूचना वापरा.</span>
+            </figcaption>
+          </figure>
+          <nav aria-label="Five routes · पाच मार्ग">
+            <ol class="map-legend">
+              {routes.map(route => (
+                <li style={`--route-color: ${route.color}`}>
+                  <a href={`#${route.id}`}><strong>{route.code}1–{route.code}3 · {route.name.en}</strong><span lang="mr">{route.name.mr}</span></a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    {routes.map(route => (
+      <section class="section route" id={route.id} style={`--route-color: ${route.color}`}>
+        <div class="shell prose">
+          <h2>{route.name.en}<span lang="mr">{route.name.mr}</span></h2>
+          <p>{route.plan.en}</p>
+          <p lang="mr">{route.plan.mr}</p>
+          <ol class="stops">
+            {route.stops.map((stop, index) => (
+              <li>
+                <h3><span class="marker">{route.code}{index + 1}</span> {stop.name.en}<span class="translation" lang="mr">{stop.name.mr}</span></h3>
+                <p>{stop.visit.en}</p>
+                <p lang="mr">{stop.visit.mr}</p>
+                {stop.href && <p class="small"><a href={stop.href}>{stop.name.en} guide <span lang="mr">/ स्थळ मार्गदर्शक</span></a></p>}
+              </li>
+            ))}
+          </ol>
+          <p class="route-note">{route.logistics.en}</p>
+          <p class="route-note" lang="mr">{route.logistics.mr}</p>
+        </div>
+      </section>
+    ))}
+
+    <section class="section" id="transport">
+      <div class="shell prose">
+        <h2>Transport, tickets and travel tips<span lang="mr">वाहतूक, तिकिटे व प्रवासाच्या सूचना</span></h2>
+        <p>Use Chhatrapati Sambhajinagar as a base. Ellora is about 31 km by road. Allow 60–90 min each way from the city depending on traffic and the wait. Ask at the bus stand for a Verul or Ellora stop and confirm the last return. The railway station is also listed as Aurangabad (AWB), and the city airport code is IXU.</p>
+        <p lang="mr">छत्रपती संभाजीनगरला मुक्काम ठेवा. वेरूळ रस्त्याने सुमारे ३१ किमी आहे. वाहतूक व प्रतीक्षा धरून शहरातून एका बाजूस ६०–९० मिनिटे ठेवा. बसस्थानकात वेरूळ किंवा एलोरा थांबा आणि शेवटची परतीची बस विचारा. रेल्वे स्थानक औरंगाबाद (AWB) नावानेही दिसते. विमानतळाचा संकेत IXU आहे.</p>
+        <ul>
+          <li><a href="/from-sambhajinagar/">From the city / <span lang="mr">शहरातून</span></a></li>
+          <li><a href="/from-railway-station/">From the railway station / <span lang="mr">रेल्वे स्थानकातून</span></a> · <a href="https://enquiry.indianrail.gov.in/mntes/">Indian Railways NTES</a></li>
+          <li><a href="/from-airport/">From the airport / <span lang="mr">विमानतळातून</span></a></li>
+        </ul>
+        <p>Check your date on the official ASI ticket service. ASI lists Ellora as closed on Tuesdays. Allow extra time for festival and weekend queues at working shrines. In hot months start early. In monsoon conditions use the <a href="/monsoon-visit/">rainy-day guide</a> and shorten the cave circuit if surfaces are wet.</p>
+        <p lang="mr">ASI च्या अधिकृत तिकीट सेवेत तारीख तपासा. ASI नुसार वेरूळ लेणी मंगळवारी बंद असतात. उत्सव व शनिवार-रविवारी देवस्थानांच्या रांगांसाठी अधिक वेळ धरा. उन्हाळ्यात लवकर निघा. पावसाळ्यात <a href="/monsoon-visit/" hreflang="en">पावसाळी भेटीचा इंग्रजी मार्गदर्शक</a> पाहा व वाट ओली असेल तर कमी लेणी निवडा.</p>
+        <p><a class="btn" href={sources.tickets}>Check official ASI tickets <span lang="mr">/ अधिकृत तिकिटे तपासा</span></a></p>
+        <p>Save an offline map, admission receipts and your return pickup point before leaving. Bring small rupee notes for short rides or small purchases where card or mobile payment is unavailable. International visitors should keep their passport and copies of any required visa and travel insurance details handy.</p>
+        <p lang="mr">निघण्यापूर्वी ऑफलाइन नकाशा, तिकिटे व परतीच्या वाहनाचा थांबा जतन करा. कार्ड किंवा मोबाइल पेमेंट चालत नसेल अशा छोट्या खरेदीसाठी आणि रिक्षासाठी सुटे रुपये ठेवा. परदेशी प्रवाशांनी पासपोर्ट, आवश्यक व्हिसाची प्रत व प्रवास विम्याचे तपशील जवळ ठेवावेत.</p>
+        <p>Wear shoes with grip for the caves and follow footwear and photography signs at shrines. Agree the fare and waiting time before a hired ride. In an emergency in India call <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296048&amp;lang=1&amp;reg=48">112</a>.</p>
+        <p lang="mr">लेण्यांसाठी पकड असलेली पादत्राणे वापरा. देवस्थानांत पादत्राणे व छायाचित्रणाचे फलक पाळा. वाहन ठरवताना भाडे व थांबण्याचा वेळ विचारा. भारतात आपत्कालीन मदतीसाठी ११२ वर फोन करा.</p>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="shell">
+        <h2>Frequently asked questions<span lang="mr">वारंवार विचारले जाणारे प्रश्न</span></h2>
+        {faq.map(item => (
+          <details class="card faq">
+            <summary>{item.q.en}<span lang="mr">{item.q.mr}</span></summary>
+            <p>{item.a.en}</p>
+            <p lang="mr">{item.a.mr}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <section class="section" id="sources">
+      <div class="shell prose">
+        <h2>Sources and existing itineraries<span lang="mr">स्रोत व इतर प्रवास योजना</span></h2>
+        <p>Travel and visit durations are planning estimates. Use the operator or site for current access and service times.</p>
+        <p lang="mr">प्रवास व भेटीचे कालावधी नियोजनासाठी अंदाज आहेत. सध्याचा प्रवेश व वेळा संबंधित स्थळ किंवा वाहतूक सेवेकडे तपासा.</p>
+        <ul>
+          {references.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
+        </ul>
+        <p><a href="/one-hour-itinerary/">One hour at Kailasa</a> · <a href="/half-day-itinerary/">Ellora in half a day</a> · <a href="/ellora-one-day-itinerary/">One day at Ellora</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="section">
+    <div class="shell">
+      <p><a href="/">Kailasa Temple <span lang="mr">/ कैलास मंदिर</span></a> · <a href="/#image-credits">Photo credits <span lang="mr">/ छायाचित्र स्रोत</span></a> · <a href="/#privacy">Privacy <span lang="mr">/ गोपनीयता</span></a></p>
+    </div>
+  </footer>
+</body>
+</html>
+
+<style>
+  .intro { margin-bottom: 1.5rem; }
+  h1 span[lang="mr"], h2 span[lang="mr"], summary span[lang="mr"], .translation { display: block; }
+  .route h2 span, .translation { color: var(--route-color); }
+  .translation { font-size: .92em; margin-top: .18rem; }
+  .map-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 562px) minmax(0, 1fr);
+    gap: clamp(1rem, 3vw, 2.5rem);
+    align-items: start;
+  }
+  .map-layout figure { margin: 0; }
+  .map-scroll { overflow-x: auto; max-width: 100%; }
+  .map-scroll:focus-visible { outline: 3px solid var(--sand); outline-offset: -3px; }
+  .map-scroll img { display: block; width: 560px; min-width: 560px; max-width: none; height: auto; }
+  .map-legend, .stops { padding: 0; margin: 0; list-style: none; }
+  .map-legend { display: grid; gap: .65rem; }
+  .map-legend a {
+    display: grid;
+    gap: .15rem;
+    padding: .7rem .9rem;
+    background: var(--stone);
+    border-inline-start: 4px dashed var(--route-color);
+    border-radius: .3rem;
+    color: var(--paper);
+  }
+  .map-legend strong { color: var(--route-color); }
+  .map-legend a:focus-visible { outline: 2px solid var(--route-color); outline-offset: 3px; }
+  .route { scroll-margin-block-start: 6rem; }
+  .stops { margin-block: 1.5rem; }
+  .stops li { padding: .8rem 0 .9rem; border-top: 1px solid #eee6d633; }
+  .stops h3 { margin: 0; }
+  .marker { font-size: .85em; color: var(--route-color); }
+  .route-note { border-inline-start: 2px solid var(--route-color); padding-inline-start: .8rem; }
+  #transport .btn { white-space: normal; max-width: 100%; }
+  header .plain-link { text-align: end; }
+  @media (max-width: 48rem) { .map-layout { grid-template-columns: minmax(0, 1fr); } }
+</style>

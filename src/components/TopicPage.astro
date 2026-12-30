@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import { sources, checked } from '../data/guide';
 import { TOPIC_GROUPS, PAGE_REVIEWED, topicPath, relatedTopics, type Topic } from '../data/topics';
+import { mapPath } from '../data/ellora-travel-map';
 
 interface Props { topic: Topic }
 const { topic } = Astro.props;
@@ -185,6 +186,8 @@ const schema = [
 {topic.facts && <section class="section" id="practical-facts"><div class="shell"><h2>Practical facts</h2><div class="table-wrap"><table><caption>{topic.h1} — verified-scope summary</caption><tbody>{topic.facts.map(f => <tr><th scope="row">{f.label}</th><td>{f.value}</td></tr>)}</tbody></table></div><p class="small">Only fields supported by ASI or UNESCO material, or explicitly marked for confirmation, are shown here. No rating, fee or opening hour is claimed as verified.</p></div></section>}
 
 {topic.stops && <section class="section" id="route-order"><div class="shell"><h2>Suggested order</h2><ol class="route-list">{topic.stops.map(stop => <li>{stop}</li>)}</ol><p class="small">An order of attention, not a timed guarantee. Closed areas, conservation work and your own pace take priority.</p></div></section>}
+
+{topic.kind === 'itinerary' && <section class="section"><div class="shell"><p><a href={mapPath}>Compare five themed routes on the Ellora travel map</a></p></div></section>}
 
 <section class="section" id="faq"><div class="shell"><h2>Frequently asked questions</h2>{topic.faqs.map(f => <details class="card faq"><summary>{f.q}</summary><p>{f.a}</p></details>)}</div></section>
 
